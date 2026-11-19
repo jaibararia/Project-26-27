@@ -1,0 +1,19 @@
+Doc Link - https://react-v9.holt.courses/lessons/no-frills-react/react-without-a-build-step
+
+What package provides access to DOM and server renderers for React?
+==> React-DOM. It provides the browser-specific rendering layer for React, handling DOM manipulation and rendering in web browsers. While React is the universal interface used across platforms (React Native, React 3D, etc.), React-DOM is specifically for browser-based applications.
+
+What method is used to create a root for rendering a React application?
+==> ReactDOM.createRoot()
+
+What is the primary purpose of React.createElement
+==> To create a React element (a JavaScript object) that describes what should be rendered. It takes three arguments: the element type (a string like 'div' or a component function), an object of attributes/props, and children. When called, it returns an element that React can use to render actual DOM nodes.
+
+Why are React and React-DOM separate packages?
+==> React is the universal interface for React that can be used across different platforms (React Native, React 3D, React 360, etc.). React-DOM is the specific rendering layer for browsers. When working in a browser, both packages are needed. Other platforms use the same React package but with their own platform-specific rendering layer.
+
+What does the React.createElement() method do?
+==> The React.createElement() method creates an instance of a React component or element. It takes three arguments: the element type (string for HTML tags or a component), an object for attributes/props, and the children. It stamps out an instance of the component to be rendered on the page.
+
+What happens when React renders a string versus a function?
+==> When React.createElement receives a string as its first argument, it creates a DOM node with that tag name (e.g., 'div', 'h1'). When it receives a function or React component, React executes that function/component to render it. Both are treated similarly by the API, allowing components and DOM elements to be used interchangeably in the component tree.
